@@ -1,0 +1,6 @@
+{
+  "name": "Café Center Andahuaylas",
+  "description": "Sitio web interactivo de Café Center en Andahuaylas con reserva de mesas, catálogo inteligente, panel de administración y Barista Virtual impulsado por IA.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
